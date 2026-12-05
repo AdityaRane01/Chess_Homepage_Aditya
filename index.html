@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KnightPlay - Play Chess Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">♞ KnightPlay</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Play</a></li>
+        <li><a href="#features">Puzzles</a></li>
+        <li><a href="#features">Lessons</a></li>
+        <li><a href="#features">Tournaments</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <button class="btn-dark" onclick="login()">Log In</button>
+        <button class="btn-green" onclick="signUp()">Sign Up</button>
+      </div>
+
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Section & Chessboard -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Play Chess Online on KnightPlay</h1>
+        <p>Play matches with friends, solve daily puzzles, and improve your strategy for free.</p>
+        <button class="btn-green big-btn" onclick="playNow()">Play Now</button>
+        <button class="btn-dark big-btn" onclick="signUp()">Sign Up</button>
+      </div>
+
+      <div class="board-box">
+        <div id="chessboard" class="chessboard"></div>
+        <p id="board-status">Click any square on the board.</p>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <h2>Explore Features</h2>
+
+      <div class="feature-grid">
+        <div class="card">
+          <h3>Play Online</h3>
+          <p>Play Blitz, Rapid, or Classical matches against players worldwide.</p>
+          <button class="btn-dark" onclick="openFeature('Play Online')">Play Match</button>
+        </div>
+
+        <div class="card">
+          <h3>Puzzles</h3>
+          <p>Improve your tactics with daily checkmates, forks, and pins.</p>
+          <button class="btn-dark" onclick="openFeature('Puzzles')">Solve Puzzles</button>
+        </div>
+
+        <div class="card">
+          <h3>Lessons</h3>
+          <p>Learn basic openings, middlegame plans, and endgames step by step.</p>
+          <button class="btn-dark" onclick="openFeature('Lessons')">Start Learning</button>
+        </div>
+
+        <div class="card">
+          <h3>Tournaments</h3>
+          <p>Join daily arenas and compete to climb the leaderboard.</p>
+          <button class="btn-dark" onclick="openFeature('Tournaments')">Join Arena</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta">
+      <h2>Ready to Make Your First Move?</h2>
+      <p>Create a free account and start playing in seconds.</p>
+      <button class="btn-green big-btn" onclick="signUp()">Get Started</button>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#" onclick="alert('Help page coming soon!')">Help</a>
+      <a href="#" onclick="alert('Contact us at support@knightplay.com')">Contact</a>
+    </div>
+    <p class="copyright">© 2026 KnightPlay. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
